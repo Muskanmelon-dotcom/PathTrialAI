@@ -70,7 +70,7 @@ python app.py
 
 ---
 
-## 🔧 Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 | --- | --- |
@@ -83,7 +83,7 @@ python app.py
 
 ---
 
-## 📊 How It Works
+##  How It Works
 
 **Step 1: Input Processing**
 - Text: Natural language patient descriptions
@@ -102,7 +102,7 @@ python app.py
 
 ---
 
-## 🔒 HIPAA and Privacy
+##  HIPAA and Privacy
 
 | | |
 | --- | --- |
@@ -139,7 +139,7 @@ What is adrenocortical carcinoma?
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -149,13 +149,13 @@ What is adrenocortical carcinoma?
 
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - ClinicalTrials.gov - NIH clinical trials database
 - OpenAI - GPT-4 and embedding models
