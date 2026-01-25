@@ -115,7 +115,7 @@ python app.py
 
 ---
 
-## 📈 Example Usage
+## Example Usage
 
 **Describe a Patient:**
 ```
