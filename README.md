@@ -23,7 +23,7 @@ Over **300,000 clinical trials** are registered on ClinicalTrials.gov, but match
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 User Input (Natural Lang)     PDF Upload (Pathology)
