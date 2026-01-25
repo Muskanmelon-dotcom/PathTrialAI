@@ -61,8 +61,8 @@ User Input (Natural Lang)     PDF Upload (Pathology)
 ### Option 2: Local Installation
 
 ```bash
-git clone https://github.com/Muskanmelon-dotcom/PathTrailAI.git
-cd PathTrail-AI
+git clone https://github.com/Muskanmelon-dotcom/PathTrialAI.git
+cd PathTrialAI
 pip install -r requirements.txt
 export OPENAI_API_KEY="your-key-here"
 python app.py
