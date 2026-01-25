@@ -1,25 +1,25 @@
-# 🧬 PathTrail AI - Clinical Trial Navigator
+#  PathTrail AI - Clinical Trial Navigator
 
 An LLM-powered system for matching cancer patients to clinical trials using natural language processing and real-time ClinicalTrials.gov API integration.
 
 ---
 
-## 🎯 Problem Statement
+## Problem Statement
 
 Over **300,000 clinical trials** are registered on ClinicalTrials.gov, but matching patients to the right trial remains largely manual. Clinicians spend hours reading eligibility criteria while patients miss potentially life-saving trials. PathTrail AI automates this process - reducing trial matching from hours to seconds.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 | --- | --- |
-| 📄 PDF Extraction | Extract patient info from pathology reports (native + scanned OCR) |
-| 💬 Natural Language | Describe patients conversationally - no rigid syntax |
-| 🌐 Live API | Real-time ClinicalTrials.gov search - always up-to-date |
-| 🎯 Semantic Ranking | Embedding-based matching, not just keywords |
-| 🔍 Smart Filtering | Filter by location, phase, biomarkers naturally |
-| ❓ Q&A | Ask questions about reports, trials, or medical concepts |
+| PDF Extraction | Extract patient info from pathology reports (native + scanned OCR) |
+| Natural Language | Describe patients conversationally - no rigid syntax |
+| Live API | Real-time ClinicalTrials.gov search - always up-to-date |
+| Semantic Ranking | Embedding-based matching, not just keywords |
+| Smart Filtering | Filter by location, phase, biomarkers naturally |
+| Q&A | Ask questions about reports, trials, or medical concepts |
 
 ---
 
@@ -49,7 +49,7 @@ User Input (Natural Lang)     PDF Upload (Pathology)
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Option 1: Google Colab (Recommended)
 
@@ -106,10 +106,10 @@ python app.py
 
 | | |
 | --- | --- |
-| ⚠️ | Demo data is de-identified - No real PHI included |
-| 🔐 | Production deployment requires HIPAA-compliant infrastructure |
-| 📋 | No data storage - Patient information is not persisted |
-| 🛡️ | Local processing - PDFs are processed in-session only |
+| Demo data is de-identified - No real PHI included |
+| Production deployment requires HIPAA-compliant infrastructure |
+| No data storage - Patient information is not persisted |
+| Local processing - PDFs are processed in-session only |
 
 **Never upload real patient data to the public demo.**
 
